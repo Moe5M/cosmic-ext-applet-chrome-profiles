@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.moe5m.CosmicExtAppletChromeProfiles</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.moe5m">
+    <name>Moe5M</name>
+  </developer>
+  <name>Chrome Profiles</name>
+  <summary>Open Chrome windows in new or existing profiles from the panel</summary>
+  <description>
+    <p>Chrome Profiles puts a Chrome button in the COSMIC panel. Its menu can open a new window, an incognito window, a window in a brand new profile, or a window in any profile Chrome already knows, straight from the desktop.</p>
+    <ul>
+      <li>New Window, New Incognito Window and New Window in New Profile at the top of the menu.</li>
+      <li>Every existing Chrome profile is listed with its name and colour; pick one to open a window in it.</li>
+      <li>New Window in New Profile asks Chrome for the next free profile directory (<code>Profile N</code>), so the new profile is managed by Chrome itself and shows up in Chrome's own profile switcher.</li>
+      <li>Works with Google Chrome installed as a Flatpak, Google Chrome from a distribution package, and Chromium (Flatpak, snap or package).</li>
+      <li>Quit Chrome closes all of its windows.</li>
+    </ul>
+    <p>The applet only reads Chrome's profile list from its <code>Local State</code> file and starts Chrome with the matching <code>--profile-directory</code> argument. Nothing leaves the computer and no Chrome data is modified by the applet.</p>
+  </description>
+  <url type="homepage">https://github.com/Moe5M/cosmic-ext-applet-chrome-profiles</url>
+  <url type="bugtracker">https://github.com/Moe5M/cosmic-ext-applet-chrome-profiles/issues</url>
+  <url type="vcs-browser">https://github.com/Moe5M/cosmic-ext-applet-chrome-profiles</url>
+  <icon type="stock">io.github.moe5m.CosmicExtAppletChromeProfiles</icon>
+  <launchable type="desktop-id">io.github.moe5m.CosmicExtAppletChromeProfiles.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-28"/>
+  </releases>
+  <provides>
+    <id>com.system76.CosmicApplet</id>
+    <binary>cosmic-ext-applet-chrome-profiles</binary>
+  </provides>
+  <categories>
+    <category>Network</category>
+  </categories>
+</component>

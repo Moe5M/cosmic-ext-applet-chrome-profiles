@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Chrome Profiles
+Comment=Open Chrome windows in new or existing profiles from the panel
+Type=Application
+Exec=cosmic-ext-applet-chrome-profiles
+Icon=io.github.moe5m.CosmicExtAppletChromeProfiles
+Terminal=false
+Categories=COSMIC;
+Keywords=COSMIC;Applet;Chrome;Chromium;Browser;Profile;Profiles;
+NoDisplay=true
+X-CosmicApplet=true
+X-HostWaylandDisplay=true

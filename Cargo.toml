@@ -1,0 +1,23 @@
+[package]
+name = "cosmic-ext-applet-chrome-profiles"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "COSMIC panel applet to open Google Chrome windows in new or existing profiles"
+repository = "https://github.com/Moe5M/cosmic-ext-applet-chrome-profiles"
+homepage = "https://github.com/Moe5M/cosmic-ext-applet-chrome-profiles"
+
+[dependencies]
+libcosmic = { git = "https://github.com/pop-os/libcosmic", rev = "3479b2fdd44c91d573628afd28888beefbb62ddc", default-features = false, features = [
+    "applet",
+    "tokio",
+    "wayland",
+] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
